@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "project": {
+    "root": "/srv/work/msi/justin-sun-prize/verify-000984/checkout",
+    "repository": "https://github.com/lluiseriksson/jsp-000984-lean",
+    "commit": "e96c45a33892c3f2b760514284055b4aeb4fe7fd",
+    "toolchain": "leanprover/lean4:v4.34.1"
+  },
+  "problems": [
+    {
+      "id": "JSP-000984",
+      "source": "https://www.erdosproblems.com/1179",
+      "requirements": [
+        {
+          "id": "erdos_1179_full",
+          "description": "For every 0 < eps < 1, there exists k : Nat -> Nat with k(N) / log_2(N) -> 1 as N -> infinity such that for every sequence of finite abelian groups G_i with |G_i| -> infinity, the probability that a uniformly random k(|G_i|)-element subset A of G_i is eps-balanced (|F_A(g) - 2^|A|/|G_i|| <= eps * 2^|A|/|G_i| for all g in G_i) converges to 1.",
+          "targets": [
+            "erdos_1179"
+          ],
+          "coverage": "full",
+          "evidence": "Verified against Erdos and Hall (1976), Houston J. Math. 2(2), pp. 173 to 180, Erdos and Renyi (1965), J. Analyse Math. 14, pp. 127 to 138, and the canonical FormalConjectures / ErdosProblems #1179 statement. Definitions repCount, IsBalanced, and successProbability in JSP000984/Defs.lean match the exact original statement; JSP000984.erdos_1179 proves the full asymptotic theorem."
+        },
+        {
+          "id": "erdos_1179_lower_bound",
+          "description": "For every finite abelian group G, every 0 < eps < 1, and every eps-balanced subset A of G, |G| <= 2^|A|.",
+          "targets": [
+            "erdos_1179_lower_bound"
+          ],
+          "coverage": "full",
+          "evidence": "Matches the sharp first-order lower bound |G| <= 2^|A| (so k(N) >= log_2 N) in Erdos and Renyi (1965) and FormalConjectures / ErdosProblems #1179, proved in JSP000984/Defs.lean."
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "erdos_1179",
+      "problem": "JSP-000984",
+      "role": "theorem",
+      "module": "JSP000984.Main",
+      "source": "JSP000984/Main.lean",
+      "declaration": "JSP000984.erdos_1179"
+    },
+    {
+      "id": "erdos_1179_lower_bound",
+      "problem": "JSP-000984",
+      "role": "theorem",
+      "module": "JSP000984.Defs",
+      "source": "JSP000984/Defs.lean",
+      "declaration": "JSP000984.erdos_1179_lower_bound"
+    }
+  ]
+}
+

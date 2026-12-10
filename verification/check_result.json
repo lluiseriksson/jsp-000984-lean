@@ -1,0 +1,281 @@
+{
+  "scope": "target_checks_only",
+  "semantic_verdict": "not_determined",
+  "preflight": {
+    "ready_for_target_checks": true,
+    "issues": [],
+    "head": "e96c45a33892c3f2b760514284055b4aeb4fe7fd",
+    "git_status": "",
+    "toolchain_file": "leanprover/lean4:v4.34.1",
+    "file_sha256": {
+      "JSP000984/Defs.lean": "e6ff8bd1d7eeaca77809db3bceed92a67deac29e0a6f69920b14a2534e057c39",
+      "JSP000984/Main.lean": "4b38b30d1c774e1bd94eb41d23fb11d2615f49f7a11e6b0fd088c3b06f699fc6",
+      "lake-manifest.json": "088c11f204b434bd53541ce34f162849449f42cef6976eb002cac8c7c60df8fa",
+      "lakefile.lean": null,
+      "lakefile.toml": "7d595f6d49e740b9ba69773d657dcaf42d61561948dcd24dd17ba7c8023aec37",
+      "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+    },
+    "manual_preconditions": [
+      "isolation and resource limits established",
+      "clean source build and trusted cache provenance recorded",
+      "actual dependency SHAs match fixed evidence",
+      "tool binaries are trusted and match the pinned toolchain",
+      "all untracked inputs and module/source mappings reviewed"
+    ],
+    "checker_compatibility": "not_probed; inspect pinned checker separately"
+  },
+  "commands": [
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "--version"
+      ],
+      "cwd": "/srv/work/msi/justin-sun-prize/verify-000984/checkout",
+      "log": "/srv/work/msi/justin-sun-prize/verify-000984/check-01/version-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.121,
+      "log_sha256": "36526a338068c343bedff5daa38fec328b4f722df1e8f0b5d026d4f0f908f3a3"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "cwd": "/srv/work/msi/justin-sun-prize/verify-000984/checkout",
+      "log": "/srv/work/msi/justin-sun-prize/verify-000984/check-01/version-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 2.179,
+      "log_sha256": "355a9a028f81641782d75d6e6b58dec70f29d2f61238a9e271690259d9bf5680"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "build",
+        "+JSP000984.Main"
+      ],
+      "cwd": "/srv/work/msi/justin-sun-prize/verify-000984/checkout",
+      "log": "/srv/work/msi/justin-sun-prize/verify-000984/check-01/0000-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 13.111,
+      "log_sha256": "1b1880ccc7229340fcc94c17f1d2778c8975cd5cb83d50cdc0aa7c1ba0850a66"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "/srv/work/msi/justin-sun-prize/verify-000984/checkout/JSP000984/Main.lean"
+      ],
+      "cwd": "/srv/work/msi/justin-sun-prize/verify-000984/checkout",
+      "log": "/srv/work/msi/justin-sun-prize/verify-000984/check-01/0000-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 150.181,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "/srv/work/msi/justin-sun-prize/verify-000984/check-01/Audit0000.lean"
+      ],
+      "cwd": "/srv/work/msi/justin-sun-prize/verify-000984/checkout",
+      "log": "/srv/work/msi/justin-sun-prize/verify-000984/check-01/0000-2.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 20.857,
+      "log_sha256": "524615ad01c37df555520794ec41f9bc9a516f3393863aa275fe9bf4fee22bea"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "build",
+        "+JSP000984.Defs"
+      ],
+      "cwd": "/srv/work/msi/justin-sun-prize/verify-000984/checkout",
+      "log": "/srv/work/msi/justin-sun-prize/verify-000984/check-01/0001-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 23.647,
+      "log_sha256": "d603c9c12ce1bba2d9c92e1552f53e67633df1a0cbbc3db217251ceac133db13"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "/srv/work/msi/justin-sun-prize/verify-000984/checkout/JSP000984/Defs.lean"
+      ],
+      "cwd": "/srv/work/msi/justin-sun-prize/verify-000984/checkout",
+      "log": "/srv/work/msi/justin-sun-prize/verify-000984/check-01/0001-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 32.527,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+        "env",
+        "lean",
+        "/srv/work/msi/justin-sun-prize/verify-000984/check-01/Audit0001.lean"
+      ],
+      "cwd": "/srv/work/msi/justin-sun-prize/verify-000984/checkout",
+      "log": "/srv/work/msi/justin-sun-prize/verify-000984/check-01/0001-2.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 19.708,
+      "log_sha256": "b3493a652b446dae15cfd44ccd0ac6707d84a8e16bc02975f849c2849d432683"
+    }
+  ],
+  "targets": [
+    {
+      "id": "erdos_1179",
+      "declaration": "JSP000984.erdos_1179",
+      "audit_file": "/srv/work/msi/justin-sun-prize/verify-000984/check-01/Audit0000.lean",
+      "audit_sha256": "dc6e7b514da7dd1d6a77bc40d7553592617f7c15102fb7f659e6257b5149a4a3",
+      "status": "standard_axioms_only",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "commands": [
+        {
+          "argv": [
+            "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "build",
+            "+JSP000984.Main"
+          ],
+          "cwd": "/srv/work/msi/justin-sun-prize/verify-000984/checkout",
+          "log": "/srv/work/msi/justin-sun-prize/verify-000984/check-01/0000-0.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 13.111,
+          "log_sha256": "1b1880ccc7229340fcc94c17f1d2778c8975cd5cb83d50cdc0aa7c1ba0850a66"
+        },
+        {
+          "argv": [
+            "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "env",
+            "lean",
+            "/srv/work/msi/justin-sun-prize/verify-000984/checkout/JSP000984/Main.lean"
+          ],
+          "cwd": "/srv/work/msi/justin-sun-prize/verify-000984/checkout",
+          "log": "/srv/work/msi/justin-sun-prize/verify-000984/check-01/0000-1.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 150.181,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "env",
+            "lean",
+            "/srv/work/msi/justin-sun-prize/verify-000984/check-01/Audit0000.lean"
+          ],
+          "cwd": "/srv/work/msi/justin-sun-prize/verify-000984/checkout",
+          "log": "/srv/work/msi/justin-sun-prize/verify-000984/check-01/0000-2.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 20.857,
+          "log_sha256": "524615ad01c37df555520794ec41f9bc9a516f3393863aa275fe9bf4fee22bea"
+        }
+      ]
+    },
+    {
+      "id": "erdos_1179_lower_bound",
+      "declaration": "JSP000984.erdos_1179_lower_bound",
+      "audit_file": "/srv/work/msi/justin-sun-prize/verify-000984/check-01/Audit0001.lean",
+      "audit_sha256": "8abd0db2f5aa920b087e4c2bd31e00dc11c7ee1ffdbf956179775c7e66dc9231",
+      "status": "standard_axioms_only",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "commands": [
+        {
+          "argv": [
+            "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "build",
+            "+JSP000984.Defs"
+          ],
+          "cwd": "/srv/work/msi/justin-sun-prize/verify-000984/checkout",
+          "log": "/srv/work/msi/justin-sun-prize/verify-000984/check-01/0001-0.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 23.647,
+          "log_sha256": "d603c9c12ce1bba2d9c92e1552f53e67633df1a0cbbc3db217251ceac133db13"
+        },
+        {
+          "argv": [
+            "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "env",
+            "lean",
+            "/srv/work/msi/justin-sun-prize/verify-000984/checkout/JSP000984/Defs.lean"
+          ],
+          "cwd": "/srv/work/msi/justin-sun-prize/verify-000984/checkout",
+          "log": "/srv/work/msi/justin-sun-prize/verify-000984/check-01/0001-1.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 32.527,
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/srv/cache/elan/toolchains/leanprover--lean4---v4.34.1/bin/lake",
+            "env",
+            "lean",
+            "/srv/work/msi/justin-sun-prize/verify-000984/check-01/Audit0001.lean"
+          ],
+          "cwd": "/srv/work/msi/justin-sun-prize/verify-000984/checkout",
+          "log": "/srv/work/msi/justin-sun-prize/verify-000984/check-01/0001-2.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 19.708,
+          "log_sha256": "b3493a652b446dae15cfd44ccd0ac6707d84a8e16bc02975f849c2849d432683"
+        }
+      ]
+    }
+  ],
+  "mechanical_status": "standard_axioms_only",
+  "tool_versions": [
+    "Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)\n",
+    "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)\n"
+  ],
+  "after": {
+    "ready_for_target_checks": true,
+    "issues": [],
+    "head": "e96c45a33892c3f2b760514284055b4aeb4fe7fd",
+    "git_status": "",
+    "toolchain_file": "leanprover/lean4:v4.34.1",
+    "file_sha256": {
+      "JSP000984/Defs.lean": "e6ff8bd1d7eeaca77809db3bceed92a67deac29e0a6f69920b14a2534e057c39",
+      "JSP000984/Main.lean": "4b38b30d1c774e1bd94eb41d23fb11d2615f49f7a11e6b0fd088c3b06f699fc6",
+      "lake-manifest.json": "088c11f204b434bd53541ce34f162849449f42cef6976eb002cac8c7c60df8fa",
+      "lakefile.lean": null,
+      "lakefile.toml": "7d595f6d49e740b9ba69773d657dcaf42d61561948dcd24dd17ba7c8023aec37",
+      "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+    },
+    "manual_preconditions": [
+      "isolation and resource limits established",
+      "clean source build and trusted cache provenance recorded",
+      "actual dependency SHAs match fixed evidence",
+      "tool binaries are trusted and match the pinned toolchain",
+      "all untracked inputs and module/source mappings reviewed"
+    ],
+    "checker_compatibility": "not_probed; inspect pinned checker separately"
+  },
+  "inputs_stable": true,
+  "manifest_sha256": "4ddfbbc5b311e6afef223abbf03de6e0ed21266d2e4a88e02f73cf5698f77d6d",
+  "script_sha256": "5db45dddcb4d588bc27e7c7161fbca5cedaa3e73e1c40843d21f5a214323cd07",
+  "exit_code": 0
+}
