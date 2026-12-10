@@ -1,0 +1,11 @@
+name = "jsp000984"
+version = "0.1.0"
+defaultTargets = ["JSP000984"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.34.1"
+
+[[lean_lib]]
+name = "JSP000984"
